@@ -1,0 +1,221 @@
+/* ========================= Reset ========================= */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* ========================= Layout ========================= */
+:root,
+html,
+body {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* ========================= Toggle Button ========================= */
+.app-toggle-btn {
+  position: fixed;
+  bottom: 10%;
+  right: 1%;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1rem;
+  background-color: var(--bg-D2);
+  color: var(--H-D);
+  transition: background 0.2s, color 0.2s;
+  z-index: 1000;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+html.dark-mode .app-toggle-btn,
+body.dark-mode .app-toggle-btn {
+  background-color: var(--bg-L2);
+  color: var(--H-L);
+}
+
+/* ========================= Body ========================= */
+body {
+  background-color: var(--bg-L);
+  color: var(--P-L);
+  overflow-x: hidden;
+}
+
+/* ========================= Spacing ========================= */
+:root {
+  --Pad-xs: 0.25rem;
+  --Pad-sm: 0.5rem;
+  --Pad-md: 1rem;
+  --Pad-lg: 1.5rem;
+  --Pad-xl: 2.5rem;
+  --Pad-xxl: 3.5rem;
+
+  --Mar-xs: 0.5rem;
+  --Mar-sm: 1rem;
+  --Mar-md: 2rem;
+  --Mar-lg: 3rem;
+  --Mar-xl: 4.5rem;
+  --Mar-xxl: 6rem;
+
+  --Gap-xs: 0.25rem;
+  --Gap-sm: 0.5rem;
+  --Gap-md: 1rem;
+  --Gap-lg: 1.5rem;
+  --Gap-xl: 2rem;
+  --Gap-xxl: 3rem;
+
+  --Rad-xs: 5px;
+  --Rad-sm: 10px;
+  --Rad-md: 20px;
+  --Rad-lg: 25px;
+  --Rad-xl: 35px;
+  --Rad-xxl: 50px;
+}
+
+/* ========================= Color Scheme ========================= */
+:root {
+  --bg-L: hsl(0, 0%, 100%);
+  --bg-L2: hsl(0, 0%, 98%);
+  --bg-L3: hsl(0, 0%, 95%);
+  --H-L: hsl(0, 0%, 10%);
+  --H-L2: hsl(0, 0%, 15%);
+  --H-L3: hsl(0, 0%, 20%);
+  --P-L: hsl(0, 0%, 25%);
+  --P-L2: hsl(0, 0%, 30%);
+  --P-L3: hsl(0, 0%, 35%);
+  --A-L: hsl(0, 0%, 20%);
+  --A-L2: hsl(0, 0%, 25%);
+  --A-L3: hsl(0, 0%, 30%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-D: hsl(0, 0%, 5%);
+    --bg-D2: hsl(0, 0%, 8%);
+    --bg-D3: hsl(0, 0%, 12%);
+    --H-D: hsl(0, 0%, 95%);
+    --H-D2: hsl(0, 0%, 90%);
+    --H-D3: hsl(0, 0%, 85%);
+    --P-D: hsl(0, 0%, 75%);
+    --P-D2: hsl(0, 0%, 70%);
+    --P-D3: hsl(0, 0%, 65%);
+    --A-D: hsl(0, 0%, 80%);
+    --A-D2: hsl(0, 0%, 75%);
+    --A-D3: hsl(0, 0%, 70%);
+  }
+}
+
+/* ========================= Manual Mode Overrides ========================= */
+html.dark-mode,
+body.dark-mode {
+  --bg-D: hsl(0, 0%, 5%);
+  --bg-D2: hsl(0, 0%, 8%);
+  --bg-D3: hsl(0, 0%, 12%);
+  --H-D: hsl(0, 0%, 95%);
+  --H-D2: hsl(0, 0%, 90%);
+  --H-D3: hsl(0, 0%, 85%);
+  --P-D: hsl(0, 0%, 75%);
+  --P-D2: hsl(0, 0%, 70%);
+  --P-D3: hsl(0, 0%, 65%);
+  --A-D: hsl(0, 0%, 80%);
+  --A-D2: hsl(0, 0%, 75%);
+  --A-D3: hsl(0, 0%, 70%);
+}
+
+html.light-mode,
+body.light-mode {
+  --bg-L: hsl(0, 0%, 100%);
+  --bg-L2: hsl(0, 0%, 98%);
+  --bg-L3: hsl(0, 0%, 95%);
+  --H-L: hsl(0, 0%, 10%);
+  --H-L2: hsl(0, 0%, 15%);
+  --H-L3: hsl(0, 0%, 20%);
+  --P-L: hsl(0, 0%, 25%);
+  --P-L2: hsl(0, 0%, 30%);
+  --P-L3: hsl(0, 0%, 35%);
+  --A-L: hsl(0, 0%, 20%);
+  --A-L2: hsl(0, 0%, 25%);
+  --A-L3: hsl(0, 0%, 30%);
+}
+
+/* ========================= Typography ========================= */
+html.dark-mode body,
+body.dark-mode {
+  background-color: var(--bg-D);
+  color: var(--P-D);
+}
+
+html.dark-mode h1,
+html.dark-mode h2,
+html.dark-mode h3,
+html.dark-mode h4,
+html.dark-mode h5,
+html.dark-mode h6,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: var(--H-D);
+}
+
+html.dark-mode p,
+body.dark-mode p {
+  color: var(--P-D);
+}
+
+html.dark-mode a,
+body.dark-mode a {
+  color: var(--A-D);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--H-L);
+  font-family: 'Montserrat', sans-serif;
+}
+
+h1 { font-size: 2.5rem; font-weight: 700; }
+h2 { font-size: 2rem; font-weight: 600; }
+h3 { font-size: 1.75rem; font-weight: 500; }
+h4 { font-size: 1.5rem; font-weight: 400; }
+h5 { font-size: 1.25rem; font-weight: 300; }
+h6 { font-size: 1rem; font-weight: 200; }
+
+p {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--P-L);
+}
+
+a {
+  font-family: 'Montserrat', sans-serif;
+  text-decoration: none;
+  color: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--A-L);
+}
+
+button {
+  font-family: 'Outfit', sans-serif;
+  cursor: pointer;
+}

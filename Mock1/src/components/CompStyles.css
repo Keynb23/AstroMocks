@@ -1,0 +1,112 @@
+.app-title {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    text-align: left;
+    gap: var(--Gap-xl);
+    margin: 0 var(--Mar-md);
+    padding: var(--Pad-md);
+}
+
+#app-h1 {
+    border: 2px solid var(--bg-3);
+    background-color: var(--bg-L2);
+    margin: 0 var(--Mar-xl);
+    padding: var(--Pad-sm);
+    border-radius: var(--Rad-xs);
+    max-width: 650px;
+}
+/* Light/Dark mode border for .app-h1 */
+html.dark-mode #app-h1,
+body.dark-mode #app-h1 {
+    color: var(--H-L);
+}
+
+#app-h3 {
+    margin: 0 var(--Mar-xxl) 0 ;
+    justify-content: flex-start;
+    background-color: var(--bg-L2);
+    padding: var(--Pad-sm);
+    border-radius: var(--Rad-xs);
+    max-width: 650px;
+}
+/* Light/Dark mode border for .app-h1 */
+html.dark-mode #app-h3,
+body.dark-mode #app-h3 {
+    color: var(--H-L);
+}
+
+/* -----------------------NAVBAR----------------- */
+.app-navbar {
+  width: 100%;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--Pad-xl);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+html.dark-mode .app-navbar,
+body.dark-mode .app-navbar {
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+.app-navbar-logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--H-D);
+  letter-spacing: 2px;
+}
+
+html.dark-mode .app-navbar-logo,
+body.dark-mode .app-navbar-logo {
+  color: var(--H-D);
+}
+
+.app-navbar-links {
+  display: flex;
+  gap: var(--Gap-lg);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.app-navbar-links li a {
+  font-size: 1rem;
+  text-decoration: none;
+  padding: var(--Pad-xs) var(--Pad-sm);
+  transition: color 0.3s;
+  color: var(--A-D);
+  background: none;
+}
+
+.app-navbar-links li a:hover,
+.app-navbar-links li a:focus {
+  color: var(--A-D);
+  background: none;
+}
+
+html.dark-mode .app-navbar-links li a,
+body.dark-mode .app-navbar-links li a {
+  color: var(--A-D);
+  background: none;
+}
+
+html.dark-mode .app-navbar-links li a:hover,
+body.dark-mode .app-navbar-links li a:hover,
+html.dark-mode .app-navbar-links li a:focus,
+body.dark-mode .app-navbar-links li a:focus {
+  color: var(--A-D);
+  background: none;
+}
+
+
+

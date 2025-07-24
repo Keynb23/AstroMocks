@@ -1,0 +1,55 @@
+.app-img-Earth {
+  width: 100%;
+  height: 100vh;
+  z-index: 0;
+  position: absolute;
+  top: 0;
+  left: 0;  
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0.75);
+}
+
+/* Main filler section styles */
+.filler {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  z-index: 1;
+  margin: 0;
+  padding: var(--Pad-xl) 0;
+}
+
+.filler-text {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: var(--Pad-lg);
+  border-radius: var(--Rad-md);
+  box-shadow: rgba(240, 46, 170, 0.4) 5px 5px, rgba(240, 46, 170, 0.3) 10px 10px, rgba(240, 46, 170, 0.2) 15px 15px, rgba(240, 46, 170, 0.1) 20px 20px, rgba(240, 46, 170, 0.05) 25px 25px;
+  text-align: left;
+}
+
+html.dark-mode .filler-text,
+body.dark-mode .filler-text {
+  box-shadow: rgba(240, 46, 170, 0.4) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+}
+
+.filler h1,
+.filler h2,
+.filler h3,
+.filler h4,
+.filler h5,
+.filler h6 {
+  text-align: left;
+  margin: var(--Mar-md) 0 var(--Mar-xs) 0;
+  font-weight: 600;
+}
+
+.filler p {
+  text-align: left;
+  margin: var(--Mar-xs) 0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  letter-spacing: var(--Letter-sp);
+}
+
